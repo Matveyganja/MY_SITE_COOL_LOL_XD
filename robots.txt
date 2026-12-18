@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://username.github.io/my-site/sitemap.xml
+Sitemap: https://matveyganja.github.io/MY_SITE_COOL_LOL_XD/sitemap.xml
